@@ -1,0 +1,332 @@
+[
+  {
+    "id": "banjir",
+    "ms": "Banjir",
+    "en": "Flood",
+    "category": "Fenomena",
+    "definition": "Keadaan apabila air melimpah atau menenggelami kawasan daratan yang biasanya kering, sama ada akibat hujan, limpahan sungai, pasang surut atau faktor lain.",
+    "crossrefs": [
+      "Banjir kilat",
+      "Banjir akibat air hujan",
+      "Banjir pasang surut"
+    ]
+  },
+  {
+    "id": "banjir-kilat",
+    "ms": "Banjir kilat",
+    "en": "Flash Flood",
+    "category": "Fenomena",
+    "definition": "Banjir yang berlaku secara mendadak dalam tempoh yang singkat, lazimnya akibat hujan lebat yang menyebabkan air terkumpul atau mengalir dengan cepat.",
+    "crossrefs": [
+      "Banjir",
+      "Hujan perolakan"
+    ]
+  },
+  {
+    "id": "banjir-akibat-air-hujan",
+    "ms": "Banjir akibat air hujan",
+    "en": "Pluvial flooding",
+    "category": "Fenomena",
+    "definition": "Banjir yang berlaku apabila hujan lebat melebihi keupayaan tanah untuk menyerap air atau sistem saliran untuk mengalirkannya.",
+    "crossrefs": [
+      "Banjir",
+      "Banjir kilat"
+    ]
+  },
+  {
+    "id": "banjir-pasang-surut",
+    "ms": "Banjir pasang surut",
+    "en": "Tidal flooding",
+    "category": "Fenomena",
+    "definition": "Banjir di kawasan pesisir atau muara yang berlaku apabila air pasang menaikkan aras air sehingga melimpahi kawasan daratan yang rendah.",
+    "crossrefs": [
+      "Banjir",
+      "Muara"
+    ]
+  },
+  {
+    "id": "banjir-gabungan",
+    "ms": "Banjir gabungan",
+    "en": "Compound flooding",
+    "category": "Fenomena",
+    "definition": "Banjir yang berlaku akibat gabungan dua atau lebih punca, seperti hujan lebat, aliran sungai tinggi dan pasang laut.",
+    "crossrefs": [
+      "Banjir",
+      "Banjir pasang surut"
+    ]
+  },
+  {
+    "id": "hujan-perolakan",
+    "ms": "Hujan perolakan",
+    "en": "Convective rain",
+    "category": "Fenomena",
+    "definition": "Hujan yang terbentuk apabila udara panas dan lembap naik, menyejuk serta mengalami pemeluwapan sehingga menghasilkan titisan hujan.",
+    "crossrefs": [
+      "Hujan mencurah",
+      "Pemeluwapan"
+    ]
+  },
+  {
+    "id": "hujan-monsun",
+    "ms": "Hujan monsun",
+    "en": "Monsoon rain",
+    "category": "Fenomena",
+    "definition": "Hujan yang berkait dengan tiupan angin monsun bermusim yang membawa udara lembap ke sesuatu kawasan.",
+    "crossrefs": [
+      "Hujan perolakan",
+      "Kerpasan"
+    ]
+  },
+  {
+    "id": "hujan-gerimis",
+    "ms": "Hujan gerimis",
+    "en": "Drizzle",
+    "category": "Fenomena",
+    "definition": "Kerpasan yang terdiri daripada titisan air yang sangat halus dan turun secara perlahan dari awan.",
+    "crossrefs": [
+      "Kerpasan",
+      "Hujan mencurah"
+    ]
+  },
+  {
+    "id": "hujan-mencurah",
+    "ms": "Hujan mencurah",
+    "en": "Rain shower",
+    "category": "Fenomena",
+    "definition": "Hujan yang turun dalam tempoh relatif singkat dan lazimnya mempunyai perubahan keamatan yang ketara.",
+    "crossrefs": [
+      "Hujan gerimis",
+      "Hujan perolakan"
+    ]
+  },
+  {
+    "id": "hujan-orografi",
+    "ms": "Hujan orografi",
+    "en": "Orographic rain",
+    "category": "Fenomena",
+    "definition": "Hujan yang terbentuk apabila udara lembap dipaksa naik apabila bertemu kawasan tanah tinggi, lalu menyejuk dan mengalami pemeluwapan.",
+    "crossrefs": [
+      "Kerpasan",
+      "Pemeluwapan"
+    ]
+  },
+  {
+    "id": "lembah-berbentuk-v",
+    "ms": "Lembah berbentuk V",
+    "en": "V-Shaped Valley",
+    "category": "Bentuk Muka Bumi",
+    "definition": "Lembah yang mempunyai dasar sempit dan sisi curam dengan keratan rentas menyerupai huruf V, terbentuk terutamanya melalui hakisan menegak sungai.",
+    "crossrefs": [
+      "Lembah sungai",
+      "Gaung"
+    ]
+  },
+  {
+    "id": "gaung",
+    "ms": "Gaung",
+    "en": "Gorge",
+    "category": "Bentuk Muka Bumi",
+    "definition": "Lembah yang dalam dan sempit dengan dinding batuan yang curam atau hampir menegak, lazimnya terbentuk melalui hakisan sungai.",
+    "crossrefs": [
+      "Lembah berbentuk V",
+      "Lembah sungai"
+    ]
+  },
+  {
+    "id": "mata-air",
+    "ms": "Mata air",
+    "en": "Spring",
+    "category": "Bentuk Muka Bumi",
+    "definition": "Tempat air bawah tanah keluar secara semula jadi ke permukaan bumi melalui rekahan atau bukaan pada tanah dan batuan.",
+    "crossrefs": [
+      "Air tanah"
+    ]
+  },
+  {
+    "id": "air-terjun",
+    "ms": "Air terjun",
+    "en": "Waterfall",
+    "category": "Bentuk Muka Bumi",
+    "definition": "Aliran air sungai atau anak sungai yang jatuh secara menegak atau hampir menegak dari aras tinggi ke aras lebih rendah.",
+    "crossrefs": [
+      "Dasar sungai",
+      "Hakisan sungai"
+    ]
+  },
+  {
+    "id": "tasik-ladam",
+    "ms": "Tasik ladam",
+    "en": "Oxbow Lake",
+    "category": "Bentuk Muka Bumi",
+    "definition": "Tasik berbentuk ladam atau bulan sabit yang terbentuk apabila liku sungai terpisah daripada saluran utama.",
+    "crossrefs": [
+      "Likuan sungai",
+      "Sungai"
+    ]
+  },
+  {
+    "id": "kipas-aluvium",
+    "ms": "Kipas aluvium",
+    "en": "Alluvial Fan",
+    "category": "Bentuk Muka Bumi",
+    "definition": "Longgokan sedimen aluvium berbentuk kipas yang terbentuk apabila aliran air keluar dari kawasan cerun ke kawasan lebih landai lalu memperlahankan halaju dan memendapkan sedimen.",
+    "crossrefs": [
+      "Dataran aluvium",
+      "Pemendapan"
+    ]
+  },
+  {
+    "id": "galur",
+    "ms": "Galur",
+    "en": "Gully",
+    "category": "Bentuk Muka Bumi",
+    "definition": "Saluran hakisan yang sempit dan dalam, terbentuk apabila aliran air permukaan tertumpu lalu menghakis tanah.",
+    "crossrefs": [
+      "Hakisan",
+      "Dataran banjir"
+    ]
+  },
+  {
+    "id": "dataran-banjir",
+    "ms": "Dataran banjir",
+    "en": "Floodplain",
+    "category": "Bentuk Muka Bumi",
+    "definition": "Kawasan tanah yang relatif rata di sepanjang sungai, terbentuk melalui pemendapan sedimen dan boleh ditenggelami air ketika banjir.",
+    "crossrefs": [
+      "Sungai",
+      "Muara sungai"
+    ]
+  },
+  {
+    "id": "lembah-sungai",
+    "ms": "Lembah sungai",
+    "en": "River Valley",
+    "category": "Bentuk Muka Bumi",
+    "definition": "Lekukan memanjang yang dibatasi kawasan lebih tinggi pada kedua-dua sisi dan dilalui sungai di bahagian dasarnya.",
+    "crossrefs": [
+      "Lembah berbentuk V",
+      "Gaung"
+    ]
+  },
+  {
+    "id": "dasar-sungai",
+    "ms": "Dasar sungai",
+    "en": "River Bed",
+    "category": "Bentuk Muka Bumi",
+    "definition": "Permukaan bahagian bawah saluran sungai yang terletak di antara kedua-dua tebing dan menjadi tempat aliran air sungai.",
+    "crossrefs": [
+      "Sungai",
+      "Air terjun"
+    ]
+  },
+  {
+    "id": "penyejatan",
+    "ms": "Penyejatan",
+    "en": "Evaporation",
+    "category": "Proses Hidrologi",
+    "definition": "Proses perubahan air daripada bentuk cecair kepada wap air akibat penerimaan tenaga, terutamanya daripada matahari.",
+    "crossrefs": [
+      "Kondensasi",
+      "Sejat peluhan"
+    ]
+  },
+  {
+    "id": "kondensasi",
+    "ms": "Kondensasi",
+    "en": "Condensation",
+    "category": "Proses Hidrologi",
+    "definition": "Proses perubahan wap air kepada titisan air apabila udara lembap menyejuk sehingga mencapai keadaan tepu.",
+    "crossrefs": [
+      "Penyejatan",
+      "Kerpasan"
+    ]
+  },
+  {
+    "id": "kerpasan",
+    "ms": "Kerpasan",
+    "en": "Precipitation",
+    "category": "Proses Hidrologi",
+    "definition": "Air yang jatuh dari atmosfera ke permukaan bumi dalam pelbagai bentuk, termasuk hujan, salji atau hujan batu.",
+    "crossrefs": [
+      "Kondensasi",
+      "Hujan monsun"
+    ]
+  },
+  {
+    "id": "sejat-peluhan",
+    "ms": "Sejat peluhan",
+    "en": "Evapotranspiration",
+    "category": "Proses Hidrologi",
+    "definition": "Jumlah kehilangan air ke atmosfera melalui gabungan proses penyejatan dari permukaan dan transpirasi tumbuhan.",
+    "crossrefs": [
+      "Penyejatan",
+      "Transpirasi"
+    ]
+  },
+  {
+    "id": "transpirasi",
+    "ms": "Transpirasi",
+    "en": "Transpiration",
+    "category": "Proses Hidrologi",
+    "definition": "Proses kehilangan wap air daripada tumbuhan, terutamanya melalui liang stoma pada daun, ke atmosfera.",
+    "crossrefs": [
+      "Sejat peluhan",
+      "Penyimpanan air dalam tanah"
+    ]
+  },
+  {
+    "id": "salji",
+    "ms": "Salji",
+    "en": "Snow ice",
+    "category": "Proses Hidrologi",
+    "definition": "Kerpasan berbentuk hablur ais yang terbentuk di atmosfera dan jatuh ke permukaan bumi apabila keadaan suhu sesuai.",
+    "crossrefs": [
+      "Kerpasan",
+      "Peleburan salji"
+    ]
+  },
+  {
+    "id": "pemintasan",
+    "ms": "Pemintasan",
+    "en": "Interception",
+    "category": "Proses Hidrologi",
+    "definition": "Proses apabila hujan atau kerpasan ditahan sementara oleh permukaan tumbuhan seperti daun, dahan dan batang sebelum sampai ke tanah.",
+    "crossrefs": [
+      "Air tembusan",
+      "Aliran batang"
+    ]
+  },
+  {
+    "id": "air-tembusan",
+    "ms": "Air tembusan",
+    "en": "Throughfall",
+    "category": "Proses Hidrologi",
+    "definition": "Bahagian kerpasan yang sampai ke permukaan tanah dengan menitis melalui celah kanopi tumbuhan atau jatuh dari daun dan dahan.",
+    "crossrefs": [
+      "Pemintasan",
+      "Aliran batang"
+    ]
+  },
+  {
+    "id": "penyusupan",
+    "ms": "Penyusupan",
+    "en": "Infiltration",
+    "category": "Proses Hidrologi",
+    "definition": "Proses kemasukan air dari permukaan bumi ke dalam tanah melalui liang dan rekahan tanah.",
+    "crossrefs": [
+      "Penapisan",
+      "Simpanan air dalam tanah"
+    ]
+  },
+  {
+    "id": "penapisan",
+    "ms": "Penapisan",
+    "en": "Percolation",
+    "category": "Proses Hidrologi",
+    "definition": "Pergerakan air ke bawah melalui liang dan lapisan tanah atau batuan selepas air menyusup ke dalam tanah.",
+    "crossrefs": [
+      "Penyusupan",
+      "Pengisian semula air tanah"
+    ]
+  }
+]
