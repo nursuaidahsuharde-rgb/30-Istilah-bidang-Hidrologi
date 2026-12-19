@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kamus Hidrologi: istilah, padanan bahasa Inggeris dan definisi berkaitan fenomena hidrologi, bentuk muka bumi dan proses hidrologi.">
+  <title>Kamus Hidrologi | Pengetahuan Hidrologi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow"><span></span> PENGETAHUAN HIDROLOGI</div>
+      <h1>Kamus Hidrologi</h1>
+      <p>Kamus ini menghimpunkan istilah berkaitan fenomena hidrologi, bentuk muka bumi dan proses hidrologi untuk membantu pembaca memahami konsep hidrologi dengan lebih jelas dan sistematik.</p>
+      <div class="crumb">Beranda <span>›</span> Data Hidrologi <span>›</span> Kamus Hidrologi</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filter-panel" aria-label="Carian istilah">
+      <div class="search-grid">
+        <label class="field">Cari Istilah
+          <input id="searchInput" type="search" placeholder="Contoh: meander, tasik ladam, air terjun..." autocomplete="off">
+        </label>
+        <label class="field">Kategori
+          <select id="categorySelect">
+            <option value="">Semua Kategori</option>
+            <option>Fenomena</option>
+            <option>Bentuk Muka Bumi</option>
+            <option>Proses Hidrologi</option>
+          </select>
+        </label>
+        <button id="searchBtn" class="primary-btn">⌕ &nbsp;Cari</button>
+        <button id="resetBtn" class="reset-btn">Reset</button>
+      </div>
+      <div class="alphabet">
+        <strong>A–Z</strong>
+        <div id="alphabetButtons" class="letters"></div>
+      </div>
+    </section>
+
+    <section class="list-heading">
+      <div>
+        <h2>Daftar Istilah</h2>
+        <p id="resultDescription">Memuatkan istilah...</p>
+      </div>
+      <span id="countBadge" class="count-badge">0 istilah</span>
+    </section>
+
+    <section id="termGrid" class="term-grid" aria-live="polite"></section>
+    <div id="emptyState" class="empty-state" hidden>
+      <div class="empty-icon">⌕</div>
+      <h3>Istilah tidak ditemukan</h3>
+      <p>Cuba kata carian atau kategori yang lain.</p>
+    </div>
+  </main>
+
+  <footer>
+    <strong>Kamus Hidrologi</strong>
+    <span>Meneroka istilah, memahami konsep, mendalami ilmu hidrologi.</span>
+  </footer>
+
+  <dialog id="definitionDialog" class="definition-dialog">
+    <button id="closeDialog" class="close-dialog" aria-label="Tutup">×</button>
+    <div class="dialog-kicker" id="dialogCategory"></div>
+    <h2 id="dialogMalay"></h2>
+    <p class="english-term" id="dialogEnglish"></p>
+    <div class="definition-label">Definisi</div>
+    <p id="dialogDefinition" class="dialog-definition"></p>
+    <div id="crossrefWrap" class="crossref-wrap">
+      <div class="definition-label">Rujukan silang</div>
+      <div id="crossrefList" class="crossref-list"></div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
