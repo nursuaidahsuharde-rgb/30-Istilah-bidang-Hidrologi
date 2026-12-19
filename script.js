@@ -104,45 +104,6 @@ function showDefinition(term) {
     noteWrap.hidden = !term.note;
   }
 
-  // Paparan rujukan silang
-  const wrap = document.getElementById("crossrefWrap");
-  const list = document.getElementById("crossrefList");
-
-  list.innerHTML = "";
-
-  const crossrefs = term.crossrefs || [];
-  wrap.hidden = crossrefs.length === 0;
-
-  crossrefs.forEach(name => {
-    const chip = document.createElement("button");
-    chip.className = "crossref-chip";
-    chip.type = "button";
-    chip.textContent = name;
-
-    chip.addEventListener("click", () => {
-      const match = allTerms.find(item =>
-        item.ms.toLocaleLowerCase("ms") === name.toLocaleLowerCase("ms") ||
-        item.en.toLocaleLowerCase("ms") === name.toLocaleLowerCase("ms")
-      );
-
-      if (match) {
-        showDefinition(match);
-      } else {
-        searchInput.value = name;
-        activeLetter = "";
-
-        [...alphabetButtons.children].forEach(b =>
-          b.classList.remove("active")
-        );
-
-        dialog.close();
-        renderTerms();
-      }
-    });
-
-    list.appendChild(chip);
-  });
-
   // Buka tetingkap definisi
   dialog.showModal();
 }
