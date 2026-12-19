@@ -82,36 +82,68 @@ function renderTerms() {
   });
 }
 function showDefinition(term) {
-  document.getElementById("dialogCategory").textContent = term.category;
-  document.getElementById("dialogMalay").textContent = term.ms;
-  document.getElementById("dialogEnglish").textContent = term.en;
-  document.getElementById("dialogDefinition").textContent = term.definition;
-  document.getElementById("dialogExample").textContent = term.example || "";
-  document.getElementById("exampleWrap").hidden = !term.example;
-  document.getElementById("dialogNote").textContent = term.note || "";
-  document.getElementById("noteWrap").hidden = !term.note;
+  document.getElementById("dialogCategory").textContent = term.category || "";
+  document.getElementById("dialogMalay").textContent = term.ms || "";
+  document.getElementById("dialogEnglish").textContent = term.en || "";
+  document.getElementById("dialogDefinition").textContent = term.definition || "";
+
+  // Maklumat contoh dan nota adalah pilihan
+  const exampleElement = document.getElementById("dialogExample");
+  const exampleWrap = document.getElementById("exampleWrap");
+
+  if (exampleElement && exampleWrap) {
+    exampleElement.textContent = term.example || "";
+    exampleWrap.hidden = !term.example;
+  }
+
+  const noteElement = document.getElementById("dialogNote");
+  const noteWrap = document.getElementById("noteWrap");
+
+  if (noteElement && noteWrap) {
+    noteElement.textContent = term.note || "";
+    noteWrap.hidden = !term.note;
+  }
+
+  // Paparan rujukan silang
   const wrap = document.getElementById("crossrefWrap");
   const list = document.getElementById("crossrefList");
+
   list.innerHTML = "";
-  wrap.hidden = !term.crossrefs.length;
-  term.crossrefs.forEach(name => {
+
+  const crossrefs = term.crossrefs || [];
+  wrap.hidden = crossrefs.length === 0;
+
+  crossrefs.forEach(name => {
     const chip = document.createElement("button");
     chip.className = "crossref-chip";
     chip.type = "button";
     chip.textContent = name;
+
     chip.addEventListener("click", () => {
-      const match = allTerms.find(item => item.ms.toLocaleLowerCase("ms") === name.toLocaleLowerCase("ms") || item.en.toLocaleLowerCase("ms") === name.toLocaleLowerCase("ms"));
-      if (match) showDefinition(match);
-      else {
+      const match = allTerms.find(item =>
+        item.ms.toLocaleLowerCase("ms") === name.toLocaleLowerCase("ms") ||
+        item.en.toLocaleLowerCase("ms") === name.toLocaleLowerCase("ms")
+      );
+
+      if (match) {
+        showDefinition(match);
+      } else {
         searchInput.value = name;
         activeLetter = "";
-        [...alphabetButtons.children].forEach(b => b.classList.remove("active"));
+
+        [...alphabetButtons.children].forEach(b =>
+          b.classList.remove("active")
+        );
+
         dialog.close();
         renderTerms();
       }
     });
+
     list.appendChild(chip);
   });
+
+  // Buka tetingkap definisi
   dialog.showModal();
 }
 document.getElementById("searchBtn").addEventListener("click", renderTerms);
