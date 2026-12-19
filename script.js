@@ -42,7 +42,7 @@ function getFilteredTerms() {
   const query = searchInput.value.trim().toLocaleLowerCase("ms");
   const category = categorySelect.value;
   return allTerms.filter(term => {
-    const searchable = `${term.ms} ${term.en} ${term.definition} ${term.crossrefs.join(" ")}`.toLocaleLowerCase("ms");
+  const searchable = `${term.ms} ${term.en} ${term.definition} ${(term.crossrefs || []).join(" ")}`.toLocaleLowerCase("ms");
     const matchesQuery = !query || searchable.includes(query);
     const matchesCategory = !category || term.category === category;
     const matchesLetter = !activeLetter || term.ms.toLocaleUpperCase("ms").startsWith(activeLetter);
